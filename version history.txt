@@ -1,0 +1,36 @@
+1.0.8
+- Put in a potential fix for a rare issue where the screen could go green.
+
+1.0.7
+- Fixed a cosmetic issue affecting the Chinese serif font.
+
+1.0.6
+- Made loading of save game files more robust (Thanks, Denis!)
+- Made the goose only load at areas that have been properly unlocked.
+- Fixed a case where the Groundskeeper couldn't decide which hat to wear.
+- Made catching items thrown over the fence register more reliably.
+- Fixed an issue that affected the crossing out of the shopping list in French.
+
+1.0.5
+- Fixed some localisation mistakes.
+- Added a setting to change the font of the settings menu.
+- Added a setting to have the camera only follow the goose, for people who experience motion sickness.
+- Fixed a crash that could happen when completing certain goals after completing the entire to-do list.
+- Added a message to the loading screen which explains that the game autosaves .
+- Added a message to the rebind menu that explains how to find the in-game controls screen.
+- Made the TV shop phone loud enough that it can be heard when the TV Shop Owner is on bell patrol.
+- Fixed a problem where new items wouldn't be placed on the bust.
+- Added this version history file to the build.
+
+1.0.4
+- Fixed some areas where the goose could become stuck.
+- Fixed an issue where a character that was outside their own normal area could stop moving.
+- Corrected some localisation mistakes.
+- Fixed certain to-do list items not getting crossed off correctly in some languages.
+
+1.0.3
+- Fixed an issue where the pub's "no geese" sign could be picked up without opening the nearby tomato box.
+
+1.0.2
+- Prevented items from drifting away from people's hands at very high framerates.
+- Fixed a delay that was happening during transition out of the options menu.
